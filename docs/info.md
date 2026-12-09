@@ -106,6 +106,8 @@ Observe Y<sub>1</sub> on `ua\[0]`. The output must remain at logic
 high for V<sub>in</sub> ≤ 0.8 V and must be at logic low for
 V<sub>in</sub> ≥ 2.0 V.
 
+**Silicon proven on ttgf0p3:** all four gates give the correct truth table (3.305 V high, within 2 mV of 0 V low, unloaded), and gate 1 switches at 1.32 V, inside the HCT 0.8–2.0 V window. The ±4 mA drive has not been tested. See [silicon_bringup.md](silicon_bringup.md).
+
 ## External hardware
 
 * 3.3 V DC power supply (≥ 50 mA capable).

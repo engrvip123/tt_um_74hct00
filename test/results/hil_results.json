@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-09",
+  "scope": "KEYSIGHT TECHNOLOGIES,HD304MSO,MY64280132,10.05.2024100325",
+  "source": "Digilent Analog Discovery 3, W1 DC, read back on 1+",
+  "limits": {
+    "VOH_MIN": 3.0,
+    "VOL_MAX": 0.3,
+    "VIL_MAX": 0.8,
+    "VIH_MIN": 2.0
+  },
+  "gates": {
+    "1": {
+      "pin": "ua[0] (PCB pin X)",
+      "truth": [
+        {
+          "a": 0,
+          "b": 0,
+          "va": -0.016015729949265728,
+          "v": 3.3057967,
+          "vmin": 3.2721,
+          "vmax": 3.3414,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 0,
+          "b": 1,
+          "va": -0.01670808372421778,
+          "v": 3.3057565,
+          "vmin": 3.273,
+          "vmax": 3.3395,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "va": 3.3094385772911914,
+          "v": 3.3056298,
+          "vmin": 3.2691,
+          "vmax": 3.3395,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "va": 3.3102100572118522,
+          "v": -0.0008939,
+          "vmin": -0.0326,
+          "vmax": 0.0328,
+          "expect": 0,
+          "pass_": true
+        }
+      ],
+      "b0_sweep": {
+        "a_min": -0.01668830218779062,
+        "a_max": 3.306827414482801,
+        "y_min": 3.3052651,
+        "pass_": true
+      },
+      "sweep": {
+        "step": 0.02,
+        "y_mid": 1.65258105,
+        "vt_rising": 1.3178602600465072,
+        "vt_falling": 1.3166288001649038,
+        "n_cross_rising": 1,
+        "n_cross_falling": 1,
+        "voh_at_vil": 3.3057382,
+        "vol_at_vih": -0.0006421,
+        "pass_": true
+      },
+      "pass_": true
+    },
+    "2": {
+      "pin": "ua[1] (PCB pin W)",
+      "truth": [
+        {
+          "a": 0,
+          "b": 0,
+          "v": 3.3052424,
+          "vmin": 3.2721,
+          "vmax": 3.3463,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 0,
+          "b": 1,
+          "v": 3.3052351,
+          "vmin": 3.2701,
+          "vmax": 3.3414,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "v": 3.3053412,
+          "vmin": 3.2721,
+          "vmax": 3.3385,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "v": -0.001725,
+          "vmin": -0.0395,
+          "vmax": 0.0357,
+          "expect": 0,
+          "pass_": true
+        }
+      ],
+      "pass_": true
+    },
+    "3": {
+      "pin": "ua[2] (PCB pin T)",
+      "truth": [
+        {
+          "a": 0,
+          "b": 0,
+          "v": 3.3053356,
+          "vmin": 3.2721,
+          "vmax": 3.3424,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 0,
+          "b": 1,
+          "v": 3.3050972,
+          "vmin": 3.274,
+          "vmax": 3.3375,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "v": 3.3054947,
+          "vmin": 3.275,
+          "vmax": 3.3375,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "v": -0.0011854,
+          "vmin": -0.0336,
+          "vmax": 0.0318,
+          "expect": 0,
+          "pass_": true
+        }
+      ],
+      "pass_": true
+    },
+    "4": {
+      "pin": "ua[3] (PCB pin U)",
+      "truth": [
+        {
+          "a": 0,
+          "b": 0,
+          "v": 3.3051092,
+          "vmin": 3.2682,
+          "vmax": 3.3453,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 0,
+          "b": 1,
+          "v": 3.304943,
+          "vmin": 3.2555,
+          "vmax": 3.3424,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 1,
+          "b": 0,
+          "v": 3.3051376,
+          "vmin": 3.2711,
+          "vmax": 3.3453,
+          "expect": 1,
+          "pass_": true
+        },
+        {
+          "a": 1,
+          "b": 1,
+          "v": -0.0015989,
+          "vmin": -0.0355,
+          "vmax": 0.0387,
+          "expect": 0,
+          "pass_": true
+        }
+      ],
+      "pass_": true
+    }
+  },
+  "shuttle": "ttgf0p3"
+}
